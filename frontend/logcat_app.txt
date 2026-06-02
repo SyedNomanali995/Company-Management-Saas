@@ -1,0 +1,627 @@
+﻿
+06-02 11:13:34.747   631   926 W InputManager-JNI: Input channel object 
+'7478629 com.company.management/com.company.management.MainActivity (client)' 
+was disposed without first being removed with the input manager!
+06-02 11:13:34.749   631   706 I ImeTracker: com.company.management:a75d14b7: 
+onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-02 11:13:34.751   631   649 V ActivityManager: Got obituary of 
+5253:com.company.management
+06-02 11:13:34.760  1175  1638 D OneSearchSuggestProvider: 
+java.util.concurrent.CompletionException: java.util.NoSuchElementException: No 
+value present
+06-02 11:13:34.760  1175  1638 D OneSearchSuggestProvider: 	at java.util.concur
+rent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+06-02 11:13:34.760  1175  1638 D OneSearchSuggestProvider: Caused by: 
+java.util.NoSuchElementException: No value present
+06-02 11:13:34.775   631   657 W ActivityTaskManager: Unable to send 
+transaction to client proc com.company.management: no app thread
+06-02 11:13:34.828  1030  1030 D CarrierSvcBindHelper: onHandleForceStop: 
+[com.company.management]
+06-02 11:13:34.835   631   812 I AppWidgetServiceImpl: Updating package 
+stopped masked state for uid 10210 package com.company.management isStopped 
+true
+06-02 11:13:34.932   631  1986 I ActivityTaskManager: Add Task{ca76809 #36 
+type=standard A=10210:com.company.management} to hidden list because adding 
+Task{792740d #37 type=standard A=10210:com.company.management}
+06-02 11:13:34.933   631  1986 I ActivityTaskManager: START u0 {flg=0x10000000 
+cmp=com.company.management/.MainActivity} with LAUNCH_SINGLE_TASK from uid 
+2000 (BAL_ALLOW_PERMISSION) result code=0
+06-02 11:13:34.963   631   669 I ActivityManager: Start proc 
+5494:com.company.management/u0a210 for next-top-activity 
+{com.company.management/com.company.management.MainActivity}
+06-02 11:13:34.964   631  1986 I AppsFilter: interaction: 
+PackageSetting{bc07d27 com.android.microdroid.empty_payload/10192} -> 
+PackageSetting{5dade3c com.company.management/10210} BLOCKED
+06-02 11:13:34.964   631  1986 I AppsFilter: interaction: 
+PackageSetting{1c6e17d com.food/10208} -> PackageSetting{5dade3c 
+com.company.management/10210} BLOCKED
+06-02 11:13:34.964   631  1986 I AppsFilter: interaction: 
+PackageSetting{e104872 com.foodandfast/10209} -> PackageSetting{5dade3c 
+com.company.management/10210} BLOCKED
+06-02 11:13:34.968  1175  1175 I TopTaskTracker: onTaskMovedToFront: (moved 
+taskInfo to front) taskId=37, baseIntent=Intent { flg=0x10000000 
+cmp=com.company.management/.MainActivity }
+06-02 11:13:34.971   631   812 I AppWidgetServiceImpl: Updating package 
+stopped masked state for uid 10210 package com.company.management isStopped 
+false
+06-02 11:13:34.973   631  1996 D CoreBackPreview: Window{cff4409 u0 Splash 
+Screen com.company.management}: Setting back callback OnBackInvokedCallbackInfo
+{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3256d72, 
+mPriority=0, mIsAnimationCallback=false}
+06-02 11:13:34.987   631   657 W ActivityTaskManager: Unable to send 
+transaction to client proc com.company.management: no app thread
+06-02 11:13:35.156  5494  5494 W ziparchive: Unable to open '/data/app/~~2dsSqJ
+zZit0m5tjxTZgOcw==/com.company.management-L6PjKdoKp2rAEttjcTKkRQ==/base.dm': 
+No such file or directory
+06-02 11:13:35.157  5494  5494 W ziparchive: Unable to open '/data/app/~~2dsSqJ
+zZit0m5tjxTZgOcw==/com.company.management-L6PjKdoKp2rAEttjcTKkRQ==/base.dm': 
+No such file or directory
+06-02 11:13:35.252  5494  5494 D nativeloader: Configuring clns-7 for other 
+apk /data/app/~~2dsSqJzZit0m5tjxTZgOcw==/com.company.management-L6PjKdoKp2rAEtt
+jcTKkRQ==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/
+app/~~2dsSqJzZit0m5tjxTZgOcw==/com.company.management-L6PjKdoKp2rAEttjcTKkRQ==/
+lib/x86_64, 
+permitted_path=/data:/mnt/expand:/data/user/0/com.company.management
+06-02 11:13:35.395   631   653 V WindowManager: Sent Transition (#16) 
+createdAt=06-02 11:13:34.706 via request=TransitionRequestInfo { type = CLOSE, 
+triggerTask = TaskInfo{userId=0 taskId=36 displayId=0 isRunning=false 
+baseIntent=Intent { flg=0x10000000 cmp=com.company.management/.MainActivity } 
+baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo
+{com.company.management/com.company.management.MainActivity} numActivities=0 
+lastActiveTime=2981248 supportsMultiWindow=true resizeMode=1 isResizeable=true 
+minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{c0cf81e 
+Task{ca76809 #36 type=standard A=10210:com.company.management}}} 
+topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false 
+launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 
+displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true 
+isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 
+isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { 
+topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= 
+falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+topActivityEligibleForUserAspectRatioButton= false 
+topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false 
+topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 
+topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false 
+isSystemFullscreenOverrideEnabled=false 
+cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden 
+freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, 
+displayChange = null, flags = 0, debugId = 16 }
+06-02 11:13:35.400   631   653 V WindowManager:         
+{WCT{RemoteToken{ca7a6b1 Task{792740d #37 type=standard 
+A=10210:com.company.management}}} m=OPEN f=MOVE_TO_TOP 
+leash=Surface(name=Task=37)/@0x8feea3b sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 
+- 1080, 2340) d=0 taskParent=-1},
+06-02 11:13:35.400   631   653 V WindowManager:         
+{WCT{RemoteToken{c0cf81e Task{ca76809 #36 type=standard 
+A=10210:com.company.management}}} m=CLOSE f=NONE 
+leash=Surface(name=Task=36)/@0x236df5d sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 
+- 1080, 2340) d=0 taskParent=-1},
+06-02 11:13:35.740   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8a359fd 
+com.android.cts.priv.ctsshim/10193} BLOCKED
+06-02 11:13:35.740   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9a696f2 
+com.google.android.youtube/10163} BLOCKED
+06-02 11:13:35.740   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f183143 
+com.android.internal.display.cutout.emulation.corner/10023} BLOCKED
+06-02 11:13:35.740   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{e104872 
+com.foodandfast/10209} BLOCKED
+06-02 11:13:35.741   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{92193c0 
+com.android.internal.display.cutout.emulation.double/10018} BLOCKED
+06-02 11:13:35.741   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4d098f9 
+com.google.android.googlequicksearchbox/10143} BLOCKED
+06-02 11:13:35.741   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{503303e 
+com.google.android.onetimeinitializer/10133} BLOCKED
+06-02 11:13:35.741   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9029e9f 
+com.google.android.ext.shared/10119} BLOCKED
+06-02 11:13:35.741   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6c2bec 
+com.android.virtualmachine.res/10191} BLOCKED
+06-02 11:13:35.741   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7f8cbb5 
+com.android.managedprovisioning.auto_generated_rro_product__/10061} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{5fe124a 
+com.android.carrierconfig.auto_generated_rro_vendor__/10089} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{5fc85bb 
+com.google.android.server.deviceconfig.resources/10196} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6e61ad8 
+com.android.systemui.emulation.pixel_3_xl/10001} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7376e31 
+com.android.systemui.emulation.pixel_4_xl/10079} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1130916 
+com.android.systemui.emulation.pixel_fold/10056} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{ee3c297 
+com.android.providers.telephony.auto_generated_characteristics_rro/10022} 
+BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{40e0c84 
+com.android.simappdialog.auto_generated_rro_product__/10000} BLOCKED
+06-02 11:13:35.742   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3e3bc6d 
+com.android.htmlviewer/10112} BLOCKED
+06-02 11:13:35.743   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4aea0a2 
+com.google.android.health.connect.backuprestore/10207} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{297f133 
+com.android.systemui.auto_generated_rro_product__/10045} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6a16cf0 
+com.google.android.apps.messaging/10142} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{38cb269 
+com.google.android.soundpicker/10149} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{77a24ee 
+com.google.android.marvin.talkbackoverlay/10090} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4566d8f 
+com.google.android.configupdater/10131} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9c8681c 
+com.android.internal.emulation.pixel_3a_xl/10027} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{bb50c25 
+com.android.internal.emulation.pixel_6_pro/10033} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f67a1fa 
+com.android.internal.emulation.pixel_7_pro/10005} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3d653ab 
+com.android.internal.emulation.pixel_8_pro/10039} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{101ea08 
+com.android.internal.emulation.pixel_9_pro/10064} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{d4f45a1 
+com.android.internal.emulation.pixel_3a/10053} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{d7de3c6 
+com.android.internal.emulation.pixel_4a/10043} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{b247f87 
+com.android.internal.emulation.pixel_6a/10062} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6cf9eb4 
+com.android.internal.emulation.pixel_7a/10068} BLOCKED
+06-02 11:13:35.744   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{bf99add 
+com.android.internal.emulation.pixel_8a/10070} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{a647652 
+com.google.android.overlay.googlewebview/10020} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{e3f8d23 
+com.google.android.apps.safetyhub/10134} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{a21f220 
+com.google.android.hotspot2.osulogin/10186} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{cfa07d9 
+com.android.simappdialog/10117} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{fafa59e 
+com.android.internal.display.cutout.emulation.hole/10084} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{873d87f 
+com.android.internal.display.cutout.emulation.tall/10041} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{684104c 
+com.android.internal.systemui.navbar.threebutton/10019} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9fa4895 
+com.android.camera2/10151} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9ec7daa 
+com.android.internal.ranchu.commonoverlay/10082} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1c6e17d 
+com.food/10208} BLOCKED
+06-02 11:13:35.745   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3777d9b 
+com.android.systemui.auto_generated_rro_vendor__/10086} BLOCKED
+06-02 11:13:35.746   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{307e538 
+com.google.android.deskclock/10166} BLOCKED
+06-02 11:13:35.746   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{383d911 
+com.android.internal.systemui.navbar.twobutton/10032} BLOCKED
+06-02 11:13:35.746   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f6cca76 
+com.google.android.as/10129} BLOCKED
+06-02 11:13:35.747   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4465877 
+com.google.android.gm/10168} BLOCKED
+06-02 11:13:35.748   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3f21ce4 
+com.android.compos.payload/10195} BLOCKED
+06-02 11:13:35.749   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f3bf54d 
+com.android.systemui.emulation.pixel_3/10048} BLOCKED
+06-02 11:13:35.749   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7d31802 
+com.android.systemui.emulation.pixel_4/10067} BLOCKED
+06-02 11:13:35.749   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9be0513 
+com.android.systemui.emulation.pixel_5/10074} BLOCKED
+06-02 11:13:35.749   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{b262350 
+com.android.systemui.emulation.pixel_6/10012} BLOCKED
+06-02 11:13:35.749   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{ddf9949 
+com.android.systemui.emulation.pixel_7/10002} BLOCKED
+06-02 11:13:35.750   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{5eb24e 
+com.android.systemui.emulation.pixel_8/10013} BLOCKED
+06-02 11:13:35.750   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8f9df6f 
+com.android.systemui.emulation.pixel_9/10015} BLOCKED
+06-02 11:13:35.751   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{352247c 
+com.android.printspooler/10124} BLOCKED
+06-02 11:13:35.751   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4ff8105 
+com.google.android.connectivity.resources.goldfish.overlay/10088} BLOCKED
+06-02 11:13:35.751   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8f7a55a 
+com.android.dreams.basic/10116} BLOCKED
+06-02 11:13:35.751   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{36f038b 
+com.google.android.networkstack.tethering.emulator/10078} BLOCKED
+06-02 11:13:35.751   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1db0c68 
+com.android.providers.settings.auto_generated_rro_product__/10072} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{87c2881 
+com.google.android.as.oss/10138} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{5fabd26 
+com.android.traceur.auto_generated_rro_product__/10065} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{2c84d67 
+com.android.internal.emulation.pixel_9_pro_fold/10069} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{b888714 
+com.google.android.devicelockcontroller/10203} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{fc1cbbd 
+com.google.android.dialer/10132} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{2c585b2 
+com.android.internal.emulation.pixel_3/10049} BLOCKED
+06-02 11:13:35.754   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6825903 
+com.android.internal.emulation.pixel_4/10071} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7f10080 
+com.android.internal.emulation.pixel_5/10059} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{2c466b9 
+com.android.internal.emulation.pixel_6/10024} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1024afe 
+com.android.internal.emulation.pixel_7/10016} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f47825f 
+com.android.internal.emulation.pixel_8/10029} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{fa5a4ac 
+com.android.internal.emulation.pixel_9/10021} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{abbb575 
+com.google.android.captiveportallogin/10126} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{b4190a 
+android.auto_generated_characteristics_rro/10073} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{40be57b 
+com.google.android.appsearch.apk/10184} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{11e5f98 
+com.android.musicfx/10106} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{29f33f1 
+com.google.android.apps.docs/10164} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{e07c16e 
+com.google.android.apps.maps/10165} BLOCKED
+06-02 11:13:35.755   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{d02bbd6 
+com.google.android.markup/10148} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{ce95e57 
+com.google.android.rkpdapp/10205} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{865dd44 
+com.google.android.contacts/10159} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3621e2d 
+com.android.server.telecom.auto_generated_rro_product__/10035} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9c6bf62 
+com.android.phone.auto_generated_characteristics_rro/10047} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{fbb88f3 
+com.google.android.overlay.googleconfig/10057} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{58589b0 
+com.android.chrome/10146} BLOCKED
+06-02 11:13:35.756   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7ef7029 
+com.android.bips.auto_generated_rro_product__/10028} BLOCKED
+06-02 11:13:35.757   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{dd56fae 
+com.google.android.apps.customization.pixel/10156} BLOCKED
+06-02 11:13:35.757   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{a7bc14f 
+com.google.android.tag/10093} BLOCKED
+06-02 11:13:35.757   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{db190dc 
+com.google.android.overlay.permissioncontroller/10052} BLOCKED
+06-02 11:13:35.757   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4e5e5e5 
+com.google.android.partnersetup/10130} BLOCKED
+06-02 11:13:35.757   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{60cd8ba 
+com.google.android.apps.wallpaper.nexus/10154} BLOCKED
+06-02 11:13:35.757   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{75d236b 
+com.google.android.apps.nexuslauncher/10180} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{334dec8 
+com.android.theme.font.notoserifsource/10011} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{13fb61 
+com.google.android.safetycenter.resources/10199} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{d1fc686 
+com.android.internal.display.cutout.emulation.waterfall/10003} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6a88b47 
+com.android.internal.systemui.navbar.transparent/10007} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1d1f74 
+com.google.android.connectivity.resources/10188} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3b3ec9d 
+com.android.providers.contacts.auto_generated_rro_product__/10066} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{421c512 
+com.google.android.feedback/10170} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{a5894e3 
+com.google.android.printservice.recommendation/10115} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{fa6bee0 
+com.google.android.apps.photos/10161} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{d837522 
+com.google.android.calendar/10152} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{967b599 
+com.google.android.documentsui/10099} BLOCKED
+06-02 11:13:35.758   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7d3205e 
+com.android.systemui.emulation.pixel_3a_xl/10026} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f759c3f 
+com.android.systemui.emulation.pixel_6_pro/10054} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{268e90c 
+com.android.systemui.emulation.pixel_7_pro/10009} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8f51255 
+com.android.systemui.emulation.pixel_8_pro/10017} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{eace46a 
+com.android.systemui.emulation.pixel_9_pro/10050} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{131bd5b 
+com.android.carrierconfig.auto_generated_rro_product__/10040} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{94189f8 
+com.android.devicediagnostics.auto_generated_rro_product__/10083} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6c17ed1 
+com.android.providers.partnerbookmarks/10113} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{bacdd36 
+com.android.wallpaper.livepicker/10109} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1c4d437 
+com.android.providers.telephony.auto_generated_rro_product__/10060} BLOCKED
+06-02 11:13:35.759   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3014da4 
+com.android.phone.auto_generated_rro_vendor__/10087} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{e0e370d 
+com.android.imsserviceentitlement/10135} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1e196c2 
+com.android.internal.emulation.pixel_9_pro_xl/10044} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{5087cd3 
+com.google.android.healthconnect.controller/10206} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8d7a010 
+com.android.internal.emulation.pixel_2_xl/10031} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{2f43709 
+com.android.internal.emulation.pixel_3_xl/10038} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4b65d0e 
+com.android.internal.emulation.pixel_4_xl/10036} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8d4132f 
+com.android.internal.emulation.pixel_fold/10080} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{57ead3c 
+com.android.bookmarkprovider/10110} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8203ac5 
+com.google.android.overlay.pixelconfigcommon/10004} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{ff3c1a c
+om.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product_
+_/10076} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{718b34b 
+com.android.systemui.emulation.pixel_3a/10063} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{3276128 
+com.android.systemui.emulation.pixel_4a/10058} BLOCKED
+06-02 11:13:35.760   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{44ebe41 
+com.android.systemui.emulation.pixel_6a/10051} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{ac4ffe6 
+com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{dbd3927 
+com.android.systemui.emulation.pixel_8a/10042} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{c2567d4 
+com.google.android.settings.intelligence/10128} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f6abf93 
+com.google.android.projection.gearhead/10141} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{387fd7d 
+com.google.android.uwb.resources/10204} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{5848bd0 
+com.android.cts.ctsshim/10194} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{bd13472 
+com.google.android.wifi.resources/10185} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{83a40c3 
+com.google.android.wifi.dialog/10187} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{a5b2d40 
+com.android.wallpaper/10178} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{bc07d27 
+com.android.microdroid.empty_payload/10192} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{1bf479 
+com.google.android.apps.wallpaper/10175} BLOCKED
+06-02 11:13:35.761   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{efa25be 
+com.google.android.odad/10137} BLOCKED
+06-02 11:13:35.762   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{6f6261f 
+com.android.settings.auto_generated_rro_product__/10006} BLOCKED
+06-02 11:13:35.762   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{165dd6c 
+com.android.systemui.emulation.pixel_9_pro_xl/10081} BLOCKED
+06-02 11:13:35.762   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f5e5f35 
+com.android.companiondevicemanager.auto_generated_characteristics_rro/10034} 
+BLOCKED
+06-02 11:13:35.762   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{42edfca 
+com.android.internal.systemui.navbar.gestural/10025} BLOCKED
+06-02 11:13:35.762   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{61053b 
+com.google.android.apps.youtube.music/10150} BLOCKED
+06-02 11:13:35.762   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{f896458 
+com.android.bluetoothmidiservice/10111} BLOCKED
+06-02 11:13:35.763   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{e22b9b1 
+com.android.storagemanager.auto_generated_rro_product__/10037} BLOCKED
+06-02 11:13:35.763   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{9432e96 
+com.google.android.cellbroadcastreceiver/10190} BLOCKED
+06-02 11:13:35.763   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{7d0ba17 
+com.android.phone.auto_generated_rro_product__/10030} BLOCKED
+06-02 11:13:35.763   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{15c6e04 
+com.android.systemui.emulation.pixel_9_pro_fold/10075} BLOCKED
+06-02 11:13:35.763   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{8f83fed 
+android.auto_generated_rro_product__/10010} BLOCKED
+06-02 11:13:35.764   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{37b9e22 
+com.google.android.inputmethod.latin/10158} BLOCKED
+06-02 11:13:35.764   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{61ce0b3 
+android.auto_generated_rro_vendor__/10085} BLOCKED
+06-02 11:13:35.764   631  1568 I AppsFilter: interaction: 
+PackageSetting{5dade3c com.company.management/10210} -> PackageSetting{4346670 
+com.google.android.apps.restore/10136} BLOCKED
+06-02 11:13:35.803  5494  5521 I cr_VariationsUtils: Failed reading seed file 
+"/data/user/0/com.company.management/app_webview/variations_seed_new"
+06-02 11:13:35.803  5494  5521 I cr_VariationsUtils: Failed reading seed file 
+"/data/user/0/com.company.management/app_webview/variations_seed"
+06-02 11:13:35.886   631   669 I ActivityManager: Start proc 5528:com.google.an
+droid.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessServi
+ce0:0/u0i3 for  
+{com.company.management/org.chromium.content.app.SandboxedProcessService0:0}
+06-02 11:13:35.950  5494  5531 E chromium: [ERROR:simple_backend_impl.cc(762)] 
+Simple Cache Backend: cache directory inaccessible right after creation; path: 
+/data/user/0/com.company.management/cache/WebView/Default/HTTP Cache/Code 
+Cache/js
+06-02 11:13:35.960   631  1986 W WindowManager: Exception thrown during 
+dispatchAppVisibility Window{7478629 u0 
+com.company.management/com.company.management.MainActivity EXITING}
+06-02 11:13:35.960   631  1986 W WindowManager: android.os.DeadObjectException
+06-02 11:13:36.248   631  1573 D CoreBackPreview: Window{38fd3e1 u0 
+com.company.management/com.company.management.MainActivity}: Setting back 
+callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallb
+ack$Stub$Proxy@43b78bf, mPriority=0, mIsAnimationCallback=false}
+06-02 11:13:36.254  1117  5571 W FontLog : java.lang.IllegalStateException: 
+Cannot perform this operation because the connection pool has been closed.
+06-02 11:13:36.387   631   653 W ziparchive: Unable to open '/data/app/~~2dsSqJ
+zZit0m5tjxTZgOcw==/com.company.management-L6PjKdoKp2rAEttjcTKkRQ==/base.dm': 
+No such file or directory
+06-02 11:13:36.390   631   653 I ActivityTaskManager: Displayed 
+com.company.management/.MainActivity for user 0: +1s484ms
+06-02 11:13:36.464   631   749 I ImeTracker: com.company.management:2b13ba93: 
+onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+06-02 11:13:36.466   631   749 I ImeTracker: com.company.management:2b13ba93: 
+onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-02 11:13:36.475  1321  1321 I GoogleInputMethodService: 
+GoogleInputMethodService.onStartInput():1986 
+onStartInput(EditorInfo{EditorInfo{packageName=com.company.management, 
+inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, 
+autoComplete=false, imeOptions=12000000, privateImeOptions=null, 
+actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, 
+initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, 
+extras=null, hintText=null, hintLocales=[]}}, false)
+06-02 11:13:36.479   631  1573 W PackageConfigPersister: App-specific 
+configuration not found for packageName: com.company.management and userId: 0
+06-02 11:13:36.749   631  1985 D CoreBackPreview: Window{cff4409 u0 Splash 
+Screen com.company.management EXITING}: Setting back callback null
+06-02 11:13:36.751   631  1568 W InputManager-JNI: Input channel object 
+'cff4409 Splash Screen com.company.management (client)' was disposed without 
+first being removed with the input manager!
+06-02 11:13:41.266  5494  5586 D ProfileInstaller: Installing profile for 
+com.company.management
+06-02 11:13:43.551  1117  1541 I ChimeraSrvcProxy: NullBinder for 
+android.net.action.RECOMMEND_NETWORKS triggering remote 
+TransactionTooLargeException due to Service without Chimera impl
+06-02 11:13:46.786  1175  1185 W s.nexuslauncher: ApkAssets: Deleting an 
+ApkAssets object '<empty> and /data/app/~~2dsSqJzZit0m5tjxTZgOcw==/com.company.
+management-L6PjKdoKp2rAEttjcTKkRQ==/base.apk' with 1 weak references
+06-02 11:13:49.567  1117  1541 I ChimeraSrvcProxy: NullBinder for 
+android.net.action.RECOMMEND_NETWORKS triggering remote 
+TransactionTooLargeException due to Service without Chimera impl
+
+

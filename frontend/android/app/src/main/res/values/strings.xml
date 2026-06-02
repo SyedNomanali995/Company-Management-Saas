@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Company Management</string>
+    <string name="title_activity_main">Company Management</string>
+    <string name="package_name">com.company.management</string>
+    <string name="custom_url_scheme">com.company.management</string>
+</resources>

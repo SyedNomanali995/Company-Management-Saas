@@ -1,0 +1,7 @@
+﻿
+    topResumedActivity=ActivityRecord{d2c5ea4 u0 
+com.company.management/.MainActivity t37}
+  ResumedActivity: ActivityRecord{d2c5ea4 u0 
+com.company.management/.MainActivity t37}
+
+
